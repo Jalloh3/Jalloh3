@@ -1,72 +1,54 @@
-# Hi, I'm Mohamed Lamarana Jalloh 👋
+# Mohamed Lamarana Jalloh
 
-### Public Health Graduate | Data Science Student
+### Public Health Graduate | Data Science Student | Health Analytics
 
-I use data analysis, statistics, and technology to understand health challenges and support evidence-based decision-making.
+I use data analysis, statistical methods, and technology to explore health challenges and support evidence-based decisions.
 
-- 🎓 Public Health graduate from Njala University
-- 📊 Data Science student at the Islamic University of Madinah
-- 🏥 Interested in health analytics, epidemiology, biostatistics, and health informatics
+- 🎓 BSc (Hons) Public Health — Njala University (2018–2022)
+- 📊 BSc (Hons) Data Science — Islamic University of Madinah (2023–2027)
+- 🏥 Interests: health analytics, epidemiology, biostatistics, and health informatics
 
 ---
 
-## About Me
+## About
 
-I have a background in Public Health and am currently pursuing a degree in Data Science. My interests lie at the intersection of healthcare, statistics, research, and technology.
+I have a background in Public Health and am pursuing a degree in Data Science. I am interested in applying analytical methods and technology to health, research, and real-world problems.
 
-I am developing my skills in data analysis, database management, statistical methods, and visualization, with a focus on applying data-driven approaches to public health and healthcare problems.
+I am building practical experience in Python, SQL, MySQL, Power BI, and Excel, with an emphasis on data cleaning, exploratory analysis, database management, visualization, and communicating findings clearly.
 
 ## Technical Skills
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" alt="Excel" />
-</p>
-
-- **Programming:** Python
-- **Database Management:** SQL, MySQL
-- **Data Visualization:** Power BI
-- **Data Analysis:** Excel, statistical analysis, exploratory data analysis
+**Programming:** Python  
+**Databases:** SQL, MySQL  
+**Visualization & Reporting:** Power BI, Excel  
+**Analytical Methods:** Data cleaning, exploratory data analysis, statistical analysis, reporting
 
 ## Selected Projects
 
-### 🏥 Hospital SQL Database
-Healthcare database development, SQL queries, data organization, and relational database management.
+### 🍕 Pizza Sales Analysis
+Exploratory analysis of sales data to understand revenue, product performance, order patterns, and trends.  
+[View repository](https://github.com/Jalloh3/Pizza-Sales-Analysis)
 
-### 📊 Malnutrition Risk Analysis
-Data analysis focused on malnutrition-related indicators and public health risk assessment.
+### 🎬 Netflix Titles Analysis
+Exploration of Netflix's catalog to examine content types, ratings, release years, countries, and genres.  
+[View repository](https://github.com/Jalloh3/Netflix-titles-Analysis)
 
-### 📈 Hospital Analytics Dashboard
-Healthcare data analysis and visualization using MySQL and Power BI.
+### 🏥 Health Data Projects
+My interests include healthcare databases, hospital analytics, and public health risk analysis. I am developing projects in these areas as I continue to build and document my portfolio.
 
 ## Areas of Interest
 
 - Public Health Analytics
-- Epidemiology
-- Biostatistics
+- Epidemiology & Biostatistics
 - Health Informatics
-- Data Science
-- Health Research
+- Data Science & Research
 - Monitoring & Evaluation
 
-## Education
+## Connect
 
-**BSc (Hons) Data Science**  
-Islamic University of Madinah
-
-**BSc (Hons) Public Health**  
-Njala University
-
-## Connect With Me
-
-<p align="center">
-  <a href="https://jalloh-m-l-portfolio.web.app">Portfolio</a> •
-  <a href="https://www.linkedin.com/in/jalloh-mohamed-l-97b1bb1a6/">LinkedIn</a> •
-  <a href="mailto:jallohmohamedlamarana3@gmail.com">Email</a>
-</p>
+- 🌐 [Portfolio](https://jalloh-m-l-portfolio.web.app)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jalloh-m-l-97b1bb1a6/)
+- 📧 [Email](mailto:jallohmohamedlamarana3@gmail.com)
 
 ---
 
