@@ -6,7 +6,7 @@ I turn health data into decisions. With a degree in public health and a data sci
 
 - 🎓 **BSc (Hons) Public Health**, Njala University (2022)
 - 🎓 **BSc (Hons) Data Science**, Islamic University of Madinah (in progress)
-- 💼 Data Analyst at **IdealNovate** · Data Analysis Instructor at **TechCrush**
+- 💼 Executive Director & Chief Analyst at **Inscribe Hub** · Data Analyst at **MedInsight** · Data Analysis Instructor at **TechCrush** · Student Support at **Learn Data**
 - 🔬 Currently building my graduation project: **predicting and mapping child malnutrition risk in Sierra Leone** with explainable machine learning
 
 ## Featured projects
