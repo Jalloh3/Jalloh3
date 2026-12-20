@@ -11,6 +11,8 @@ I turn health data into decisions. With a degree in public health and a data sci
 
 ## Featured projects
 
+Each link opens the project page with its results, figures and screenshots. Source code is available on request.
+
 | Project | What it shows | Tools |
 |---|---|---|
 | **[Hospital Management Database](https://github.com/Jalloh3/hospital-management-database)** | Normalised 8-table hospital database with 13 analytical queries on occupancy, mortality, readmissions, malaria seasonality and maternal care. Tested automatically on SQLite and MySQL 8. | MySQL · SQL window functions · Python |
