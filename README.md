@@ -11,7 +11,7 @@ I turn health data into decisions. With a degree in public health and a data sci
 
 ## Featured projects
 
-Each link opens the project page with its results, figures and screenshots. Source code is available on request.
+Each link opens the project page with its results, figures and screenshots. Source code is available on request, except for the Online Shoppers, Pizza and Netflix projects, whose code is open to view.
 
 | Project | What it shows | Tools |
 |---|---|---|
